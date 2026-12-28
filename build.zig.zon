@@ -1,0 +1,13 @@
+.{
+    .name = .cva,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xf60023d5acaab66d,
+    .dependencies = .{
+        .clsx = .{
+            .url = "https://github.com/smithersai/clsx-zig/archive/a3e8fe416ff6ae11d5589570995c9126bbd7e14e.tar.gz",
+            .hash = "clsx-0.1.0-D5tmJlI_AADz1L10jvXG42zcn0a03Rny7oifJZPn8qZz",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "README.md", "LICENSE" },
+}

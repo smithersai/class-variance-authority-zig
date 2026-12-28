@@ -1,0 +1,8 @@
+{
+  "name": "cva-parity",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "class-variance-authority": "0.7.1"
+  }
+}
